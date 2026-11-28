@@ -13,12 +13,12 @@
             <span class="navbar-brand fw-bold">SISTEM INFORMASI</span>
             <ul class="navbar-nav ms-auto">
                 <li class="nav-item"><a class="nav-link" href="{{ route('admin.dashboard') }}">Dashboard</a></li>
-                   <li class="nav-item">
-       <form action="{{ route('logout') }}" method="POST" class="d-inline">
-           @csrf
-           <button type="submit" class="nav-link btn btn-link">Logout</button>
-       </form>
-   </li>
+                <li class="nav-item">
+    <form action="{{ route('logout') }}" method="POST" class="d-inline">
+        @csrf
+        <button type="submit" class="nav-link btn btn-link">Logout</button>
+    </form>
+</li>
 </ul>
         </div>
     </nav>
@@ -29,6 +29,7 @@
             <ul class="nav flex-column">
                 <li class="nav-item"><a class="nav-link text-white" href="{{ route('admin.dashboard') }}">Dashboard</a></li>
                 <li class="nav-item"><a class="nav-link text-white" href="{{ route('admin.projects.index') }}">Data Project</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="{{ route('admin.users.index') }}">Data Users</a></li>
             </ul>
         </aside>
 

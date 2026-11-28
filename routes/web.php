@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Admin\ProjectController as AdminProjectController;
+use App\Http\Controllers\Admin\UserController as AdminUserController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\MahasiswaController;
 use App\Http\Controllers\ProjectController;
@@ -39,4 +40,7 @@ Route::prefix('admin')->name('admin.')->middleware('auth')->group(function () {
     })->name('dashboard');
 
     Route::resource('projects', AdminProjectController::class)->except(['show']);
+        Route::resource('users', AdminUserController::class)
+        ->only(['index', 'store', 'update', 'destroy']);
+
 });
